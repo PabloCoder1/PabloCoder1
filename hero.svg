@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Pablo Lima — Desenvolvedor Full Stack</title><desc id="desc">Banner profissional de Pablo Lima com identidade visual azul e roxa da Neurix, localização Santos, SP, e competências em software, automação e dados.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17132b"/><stop offset=".55" stop-color="#0b1020"/><stop offset="1" stop-color="#0b1929"/></linearGradient>
+ <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f8fafc"/><stop offset=".45" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8097c7" stroke-opacity=".065"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="328" rx="18" fill="url(#bg)" stroke="#334155"/>
+<rect x="2" y="2" width="996" height="326" rx="17" fill="url(#grid)"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, DejaVu Sans Mono, monospace">
+<circle cx="42" cy="39" r="5" fill="#34d399"/><text x="56" y="44" font-size="13" fill="#a5b4cb" letter-spacing=".7">~/PabloCoder1 · Santos, SP · Brasil</text>
+<text x="40" y="112" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="61" fill="url(#name)" letter-spacing="-1.5">Pablo Lima</text>
+<rect x="42" y="129" width="102" height="4" rx="2" fill="url(#line)"/>
+<text x="42" y="165" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f1f5f9">Desenvolvedor Full Stack</text>
+<text x="42" y="195" font-size="15" fill="#b8c6dd">Bacharel em Sistemas de Informação</text>
+<text x="42" y="227" font-size="15" fill="#b8c6dd">Software, automação, dados e produtos digitais.</text>
+<text x="42" y="273" font-size="13" fill="#34d399">&gt;</text><text x="60" y="273" font-size="13" fill="#e2e8f0">Transformando problemas em soluções.</text>
+<rect x="42" y="293" width="7" height="14" rx="1" fill="#a78bfa"/>
+<rect x="578" y="48" width="382" height="240" rx="12" fill="#090d18" stroke="#2a354d"/>
+<path d="M590 48H948Q960 48 960 60V82H578V60Q578 48 590 48Z" fill="#1b2336"/>
+<circle cx="596" cy="65" r="4" fill="#fb7185"/><circle cx="610" cy="65" r="4" fill="#fbbf24"/><circle cx="624" cy="65" r="4" fill="#34d399"/>
+<text x="770" y="69" font-size="12" fill="#cbd5e1" text-anchor="middle">profile.ts</text>
+<g font-size="13.5" fill="#b7c7df">
+<text x="593" y="109" fill="#64748b">01</text><text x="625" y="109"><tspan fill="#c4b5fd">const</tspan> pablo = {</text>
+<text x="593" y="132" fill="#64748b">02</text><text x="635" y="132">role: <tspan fill="#6ee7b7">"Full Stack"</tspan>,</text>
+<text x="593" y="155" fill="#64748b">03</text><text x="635" y="155">focus: [<tspan fill="#6ee7b7">"web", "APIs", "IA"</tspan>],</text>
+<text x="593" y="178" fill="#64748b">04</text><text x="635" y="178">stack: [<tspan fill="#6ee7b7">"TS", "React", "SQL"</tspan>],</text>
+<text x="593" y="201" fill="#64748b">05</text><text x="635" y="201">building: <tspan fill="#6ee7b7">"Neurix"</tspan>,</text>
+<text x="593" y="224" fill="#64748b">06</text><text x="635" y="224">mindset: <tspan fill="#6ee7b7">"solve real problems"</tspan></text>
+<text x="593" y="247" fill="#64748b">07</text><text x="625" y="247">};</text><rect x="646" y="236" width="7" height="14" rx="1" fill="#a78bfa"/>
+</g></g></svg>
